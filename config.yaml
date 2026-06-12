@@ -1,0 +1,57 @@
+# APMCM 中文赛项论文模板配置
+name: "APMCM 中文赛项论文模板"
+description: "亚太地区大学生数学建模竞赛（中文赛项）论文模板，包含承诺书、摘要页、正文格式"
+version: "1.0"
+author: "APMCM组委会"
+# 模板文件
+files:
+  cover: "Cover.docx"        # 封面文件（承诺书+摘要页）
+  body: "3.docx"             # 正文模板（摘要之后的内容）
+# 需要填写的变量
+variables:
+  - name: "problem_choice"
+    label: "选题"
+    type: "select"
+    options: ["A", "B", "C"]
+    required: true
+  - name: "team_id"
+    label: "参赛队号"
+    type: "string"
+    pattern: "^apmcm262[0-9]{8}$"
+    required: true
+    description: "共13位，例如 apmcm26200001"
+  - name: "school_name"
+    label: "所属学校全名"
+    type: "string"
+    required: true
+    description: "填写完整的学校全称，不含院系名"
+  - name: "title"
+    label: "论文标题"
+    type: "string"
+    required: true
+  - name: "abstract"
+    label: "摘要"
+    type: "text"
+    required: true
+    description: "200-300字，概括模型与结论"
+  - name: "keywords"
+    label: "关键词"
+    type: "string"
+    required: false
+    default: "数学建模；优化；预测"
+  - name: "member1"
+    label: "队员1姓名"
+    type: "string"
+    required: true
+  - name: "member2"
+    label: "队员2姓名"
+    type: "string"
+    required: true
+  - name: "member3"
+    label: "队员3姓名"
+    type: "string"
+    required: true
+  - name: "sign_date"
+    label: "承诺书签署日期"
+    type: "date"
+    default: "2026年6月15日"
